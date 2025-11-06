@@ -21,7 +21,8 @@ jobs:
         run: pip install -r requirement.txt
 
       - name: Train model
-        run: python src/train.py
+        run: python -m src.train
+
 
       - name: Test FastAPI import
         run: python -c "import fastapi; print('✅ FastAPI OK')"
